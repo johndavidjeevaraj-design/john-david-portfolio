@@ -2,19 +2,23 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "John David Jeevaraj | Full Stack Developer",
+  title: "John David Jeevaraj | Full-Stack Developer & Product Builder",
   description:
-    "Portfolio of John David Jeevaraj, an Information Technology graduate building full-stack web applications, e-commerce platforms and interactive digital experiences.",
+    "The portfolio of John David Jeevaraj — full-stack developer, entrepreneur and Information Technology graduate building web applications, e-commerce platforms and digital products.",
   applicationName: "John David Jeevaraj Portfolio",
   keywords: [
     "John David Jeevaraj",
     "Full Stack Developer",
+    "Product Builder",
+    "Entrepreneur",
     "Frontend Developer",
     "Backend Developer",
     "Next.js",
     "React",
     "TypeScript",
     "Node.js",
+    "Flutter",
+    "Dart",
     "Hosur",
     "Tamil Nadu",
   ],
@@ -33,18 +37,18 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    title: "John David Jeevaraj | Full Stack Developer",
+    title: "John David Jeevaraj | Full-Stack Developer & Product Builder",
     description:
-      "Explore selected full-stack projects, technical skills and digital experiences built by John David Jeevaraj.",
+      "Explore selected software projects, technical skills and digital products built by John David Jeevaraj.",
     siteName: "John David Jeevaraj Portfolio",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
     images: ["/opengraph-image"],
-    title: "John David Jeevaraj | Full Stack Developer",
+    title: "John David Jeevaraj | Full-Stack Developer & Product Builder",
     description:
-      "Full-stack projects, technical skills and digital experiences by John David Jeevaraj.",
+      "Software projects, technical skills and digital products by John David Jeevaraj.",
   },
 };
 
