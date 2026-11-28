@@ -76,7 +76,7 @@ export default function Skills() {
   return (
     <section className="section skills" id="skills">
       <div className="section-top">
-        <span className="eyebrow">06 / TECHNICAL EXPERTISE</span>
+        <span className="eyebrow">05 / TECHNICAL EXPERTISE</span>
         <span className="section-caption">
           TECHNOLOGIES BEHIND THE PRODUCTS I BUILD.
         </span>
