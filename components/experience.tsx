@@ -81,6 +81,11 @@ export default function Experience() {
               Er. Perumal Manimekalai College of Engineering
             </p>
 
+            <p>
+              Undergraduate degree focused on information technology,
+              software development and computing fundamentals.
+            </p>
+
             <span className="education-location">
               TAMIL NADU, INDIA
             </span>
