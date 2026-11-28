@@ -483,29 +483,38 @@ export default function Portfolio() {
 
           <div className="about-copy">
             <p className="about-lead">
-              Technology is my medium.{" "}
-              <em>Creativity is my approach.</em>
+              I build digital products.{" "}
+              <em>And I care about how they work.</em>
             </p>
 
             <p>
-              I am an Information Technology graduate interested
-              in building digital products that combine engineering,
-              design and functionality.
+              I&apos;m John David Jeevaraj, an Information Technology
+              graduate, full-stack developer and entrepreneur based in
+              Tamil Nadu, India. I work across frontend interfaces,
+              backend systems and the product decisions that connect them.
             </p>
 
             <p>
-              From developing a live e-commerce platform to exploring
-              interactive 3D experiences, I enjoy taking ideas from
-              concept to implementation.
+              My work includes building and operating Rebesta Fresh,
+              developing a multi-role food delivery platform, and exploring
+              interactive web experiences. I enjoy taking a problem from
+              its first idea through design, implementation and iteration.
+            </p>
+
+            <p>
+              I&apos;m currently looking for opportunities to contribute
+              to a product-focused engineering team while continuing to
+              build useful products of my own.
             </p>
 
             <div className="about-actions">
               <a
-                href="/John-David-Jeevaraj-Resume.pdf"
-                download="John-David-Jeevaraj-Resume.pdf"
+                href="https://github.com/johndavidjeevaraj-design"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-link"
               >
-                DOWNLOAD RESUME ↓
+                EXPLORE GITHUB ↗
               </a>
 
               <a
@@ -579,7 +588,7 @@ export default function Portfolio() {
       {/* CONTACT */}
       <section className="contact" id="contact">
         <span className="eyebrow">
-          08 / START A CONVERSATION
+          07 / START A CONVERSATION
         </span>
 
         <h2>
