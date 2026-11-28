@@ -2637,3 +2637,37 @@ main {
     animation: none;
   }
 }
+
+
+/* =========================================
+   NAVIGATION REFINEMENTS
+========================================= */
+
+.hero-nav-links a:focus-visible,
+.hero-logo:focus-visible,
+.text-link:focus-visible,
+.project-action:focus-visible,
+.contact a:focus-visible,
+.footer a:focus-visible {
+  outline: 2px solid #8ebd2e;
+  outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+  .hero-nav-links a:first-child,
+  .hero-nav-links a:nth-child(2),
+  .hero-nav-links a:nth-child(3),
+  .hero-nav-links a:nth-child(4),
+  .hero-nav-links a:nth-child(5),
+  .hero-nav-links a:nth-child(6) {
+    display: none;
+  }
+
+  .hero-nav-links .hero-contact-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+  }
+}
