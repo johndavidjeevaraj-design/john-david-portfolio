@@ -23,15 +23,16 @@ export default function Hero() {
         </a>
 
         <span className="hero-nav-center">
-          FULL STACK DEVELOPER
+          DEVELOPER / ENTREPRENEUR
         </span>
 
         <nav className="hero-nav-links" aria-label="Main navigation">
           <a href="#about">ABOUT</a>
           <a href="#work">WORK</a>
+          <a href="#capabilities">CAPABILITIES</a>
           <a href="#skills">SKILLS</a>
-          <a href="#experience">EXPERIENCE</a>
-          <a href="#certifications">CERTIFICATIONS</a>
+          <a href="#experience">JOURNEY</a>
+          <a href="#academic-project">ACADEMIC</a>
 
           <a href="#contact" className="hero-contact-link">
             LET&apos;S TALK <span>↗</span>
@@ -113,9 +114,10 @@ export default function Hero() {
         <div className="hero-bottom">
           <p className="hero-description">
             I&apos;m John David Jeevaraj — an Information Technology
-            graduate and full-stack developer focused on building{" "}
+            graduate, full-stack developer and entrepreneur focused on
+            building{" "}
             <strong>
-              functional digital products and meaningful web experiences.
+              useful digital products and thoughtful web experiences.
             </strong>
           </p>
 
@@ -151,9 +153,9 @@ export default function Hero() {
               <i>✳</i>
               <span>WEB ENGINEERING</span>
               <i>✳</i>
-              <span>UI / UX DESIGN</span>
+              <span>MOBILE APPLICATIONS</span>
               <i>✳</i>
-              <span>CREATIVE TECHNOLOGY</span>
+              <span>PRODUCT DEVELOPMENT</span>
               <i>✳</i>
             </div>
           ))}

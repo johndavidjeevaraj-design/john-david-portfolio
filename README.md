@@ -1,6 +1,23 @@
-# John David — Minimal Sci-Fi Portfolio
+# John David Jeevaraj — Portfolio
 
-A minimal, editorial portfolio for a creative technologist. Built with Next.js App Router, React and TypeScript. No icon library, component library, card UI or animation runtime is required; the orbital hero artwork and motion are CSS-driven.
+A personal portfolio showcasing full-stack engineering, product development and creative technology.
+
+Built with **Next.js App Router, React, TypeScript and CSS**. The visual direction is editorial and minimal: warm off-white surfaces, dark typography, restrained lime accents and motion used with purpose.
+
+## Featured work
+
+- **Rebesta Fresh** — a live farm-to-home e-commerce platform.
+- **Rebesta Food** — a multi-role food delivery platform in development.
+- **SmartNest** — an interactive smart-home web experience and 3D-oriented concept.
+- **AR Navigation** — an academic project exploring assistive navigation for visually impaired people.
+
+## Technology
+
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
+- **Backend:** Node.js, Express.js, REST APIs, authentication and database integration
+- **Mobile:** Flutter, Dart
+- **Tools & creative technology:** Git, GitHub, Linux, GSAP, Lenis, Canva
+- **Programming:** Python, C++
 
 ## Run locally
 
@@ -9,7 +26,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open [http://localhost:3000](http://localhost:3000).
 
 ## Production build
 
@@ -18,10 +35,19 @@ npm run build
 npm start
 ```
 
-## Customize
+## Project structure
 
-- Edit project content and capabilities in `components/portfolio.tsx`.
-- Edit colors, typography, layout and motion in `app/globals.css`.
-- Update metadata in `app/layout.tsx`.
+- `app/` — Next.js App Router, metadata and global styles
+- `components/hero.tsx` — navigation and hero experience
+- `components/portfolio.tsx` — selected projects, about, capabilities and contact
+- `components/experience.tsx` — internship experience and education
+- `components/skills.tsx` — technical skills
+- `components/certifications.tsx` — academic project
 
-The project URLs and profile links are based on details supplied by the owner. Add a LinkedIn URL and a downloadable resume when available.
+## Contact
+
+- GitHub: [johndavidjeevaraj-design](https://github.com/johndavidjeevaraj-design)
+- LinkedIn: [John David Jeevaraj](https://www.linkedin.com/in/johndavid-jeevaraj-5b2460278/)
+- Email: johndavid.jeevaraj@gmail.com
+
+Project descriptions reflect work completed, work in progress and concepts as labelled on the portfolio.

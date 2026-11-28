@@ -9,7 +9,7 @@ export default function AcademicProject() {
   return (
     <section className="section certifications" id="academic-project">
       <div className="section-top">
-        <span className="eyebrow">07 / ACADEMIC PROJECT</span>
+        <span className="eyebrow">06 / ACADEMIC PROJECT</span>
         <span className="section-caption">
           APPLYING TECHNOLOGY TO A REAL-WORLD CHALLENGE.
         </span>

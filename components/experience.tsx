@@ -26,7 +26,7 @@ const internships = [
 export default function Experience() {
   return (
     <section className="section experience" id="experience">
-      <span className="eyebrow">05 / EXPERIENCE & EDUCATION</span>
+      <span className="eyebrow">04 / EXPERIENCE & EDUCATION</span>
 
       <h2>
         MY
@@ -79,6 +79,11 @@ export default function Experience() {
 
             <p>
               Er. Perumal Manimekalai College of Engineering
+            </p>
+
+            <p>
+              Undergraduate degree focused on information technology,
+              software development and computing fundamentals.
             </p>
 
             <span className="education-location">

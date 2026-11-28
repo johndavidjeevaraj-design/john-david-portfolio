@@ -44,14 +44,28 @@ const skillGroups = [
   },
   {
     number: "04",
-    title: "Programming & Additional Knowledge",
+    title: "Mobile Application Development",
     description:
-      "Programming fundamentals, cloud concepts and creative digital tools.",
+      "Building cross-platform mobile experiences for customer, partner and operations workflows.",
+    skills: [
+      "Flutter",
+      "Dart",
+      "Mobile UI Development",
+      "Multi-role App Workflows",
+    ],
+  },
+  {
+    number: "05",
+    title: "Programming & Creative Technology",
+    description:
+      "Programming fundamentals, cloud concepts and motion-led digital experiences.",
     skills: [
       "Python",
       "C++",
       "Google Cloud Fundamentals",
       "Microsoft Azure Fundamentals",
+      "GSAP",
+      "Lenis",
       "Canva",
       "UI Design",
     ],
@@ -62,7 +76,7 @@ export default function Skills() {
   return (
     <section className="section skills" id="skills">
       <div className="section-top">
-        <span className="eyebrow">06 / TECHNICAL EXPERTISE</span>
+        <span className="eyebrow">05 / TECHNICAL EXPERTISE</span>
         <span className="section-caption">
           TECHNOLOGIES BEHIND THE PRODUCTS I BUILD.
         </span>
