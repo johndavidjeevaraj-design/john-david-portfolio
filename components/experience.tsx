@@ -26,7 +26,7 @@ const internships = [
 export default function Experience() {
   return (
     <section className="section experience" id="experience">
-      <span className="eyebrow">05 / EXPERIENCE & EDUCATION</span>
+      <span className="eyebrow">04 / EXPERIENCE & EDUCATION</span>
 
       <h2>
         MY
